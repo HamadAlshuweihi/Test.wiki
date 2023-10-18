@@ -26,26 +26,26 @@
 
 ### Job and Scholarship Listings:
 7. Admins can access and manage job listings
-* Admin can add a job listing
-* Admin can edit job listing
-* Admin can delete job listing
-* Admin can view who has applied for job listing
+   * Admin can add a job listing
+   * Admin can edit job listing
+   * Admin can delete job listing
+   * Admin can view who has applied for job listing
 8. Admins can access and manage scholarship listings
-* Admin can add scholarship listing
-* Admin can edit scholarship listing
-* Admin can delete scholarship listing
-* Admin can view who has applied for scholarship listing
+   * Admin can add scholarship listing
+   * Admin can edit scholarship listing
+   * Admin can delete scholarship listing
+   * Admin can view who has applied for scholarship listing
 9. Users can find job and scholarship listings
-* User can choose to view scholarships, jobs, or all listings
-* The system will display the appropriate category of listings for which the user is qualified based on the information in their profile
-1. Users can select a listing to view more details
-2. Users can instantly apply for a listing
-* Users can use advanced filters for a more tailored search.
-1. User can filter jobs and scholarships by location
-2. User can filter jobs and scholarships by industry
-3. User can filter jobs by and scholarships by wage/award
-4. User can filter jobs between full/part-time
-5. User can filter scholarships between essays required/not required
+   * User can choose to view scholarships, jobs, or all listings
+   * The system will display the appropriate category of listings for which the user is qualified based on the information in their profile
+     * Users can select a listing to view more details
+     * Users can instantly apply for a listing
+   * Users can use advanced filters for a more tailored search.
+     * Users can filter jobs and scholarships by location
+     * Users can filter jobs and scholarships by industry
+     * Users can filter jobs by and scholarships by wage/award
+     * Users can filter jobs between full/part-time
+     * Users can filter scholarships between essays required/not required
 
 
 Notifications:
