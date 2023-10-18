@@ -51,11 +51,11 @@
 Notifications:
 
 
-🟩 10. Users can choose to receive notifications for new job and scholarship opportunities that match their criteria.
+ 10. Users can choose to receive notifications for new job and scholarship opportunities that match their criteria.
 
        * The system will display notifications
 
-🟩 11. Admins can choose to receive notifications for new job and scholarship applications
+ 11. Admins can choose to receive notifications for new job and scholarship applications
 
        * The system will display notifications
 
@@ -63,19 +63,19 @@ Notifications:
 Admin Panel:
 
 
-🟩 12. Admins can log in securely.
+ 12. Admins can log in securely.
 
        * Admins can enter their email and password to securely log in.
 
        * Admin is verified and brought to the admin menu screen.
 
-🟩 13. Admins have privileged accounts that can do things other users cannot
+ 13. Admins have privileged accounts that can do things other users cannot
 
        * Admins have access to listing functions
 
        * Admins can view user profiles.
 
-🟩 14. New admin accounts can be created
+ 14. New admin accounts can be created
 
        * Same biographical info required as a new user
 
