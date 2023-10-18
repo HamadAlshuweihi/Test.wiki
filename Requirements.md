@@ -1,31 +1,30 @@
 # Required
 
 ### User Registration and Profile Management 
-* Users can sign up with their personal information.
-
-*Users can/must enter basic biographical information
-1. First/last name, birthday, email address, etc.
-*  Users can create a password
-1. Must be 8+ characters in length
-2. Must contain at least one number and one special character
+1. Users can sign up with their personal information.
+   * Users can/must enter basic biographical information
+     1. First/last name, birthday, email address, etc.
+   *  Users can create a password
+     1. Must be 8+ characters in length
+     2. Must contain at least one number and one special character
 2. Users can enter their academic history information.
-* Users can add any educational institutions attended i.e: institution name, state, city, degree received
-* Users can add credentials from institutions, such as GPA and degree.
-* Users can add previous scholarships awarded
+   * Users can add any educational institutions attended i.e: institution name, state, city, degree received
+   * Users can add credentials from institutions, such as GPA and degree.
+   * Users can add previous scholarships awarded
 3. Users can enter their employment history and professional background information.
-* Users can enter in internship history i.e. organization, start/end date, specialization
-* Users can enter employment history
-* Users can enter professional skills or certifications
+   * Users can enter in internship history i.e. organization, start/end date, specialization
+   * Users can enter employment history
+   * Users can enter professional skills or certifications
 4. Users can easily manage and update their profiles.
-* Bio information
-* Academic information
-* Professional information
+   * Bio information
+   * Academic information
+   * Professional information
 5. The system will save all this information as a new user in the database.
 6. Users can securely log in to their account.
-* Users can enter their email and password to securely log in.
-* User is verified and brought to the main menu screen.
+   * Users can enter their email and password to securely log in.
+   * User is verified and brought to the main menu screen.
 
-# Job and Scholarship Listings:
+### Job and Scholarship Listings:
 7. Admins can access and manage job listings
 * Admin can add a job listing
 * Admin can edit job listing
