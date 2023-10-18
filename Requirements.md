@@ -3,10 +3,10 @@
 ### User Registration and Profile Management 
 1. Users can sign up with their personal information.
    * Users can/must enter basic biographical information
-     1. First/last name, birthday, email address, etc.
+     * First/last name, birthday, email address, etc.
    * Users can create a password
-     1. Must be 8+ characters in length
-     2. Must contain at least one number and one special character
+     * Must be 8+ characters in length
+     * Must contain at least one number and one special character
 2. Users can enter their academic history information.
    * Users can add any educational institutions attended i.e: institution name, state, city, degree received
    * Users can add credentials from institutions, such as GPA and degree.
