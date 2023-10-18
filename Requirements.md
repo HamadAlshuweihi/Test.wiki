@@ -6,7 +6,8 @@
 
 ## User Registration and Profile Management 
 ### Users can sign up with their personal information.
-*Users can/must enter basic biographical information
+
+ *Users can/must enter basic biographical information
 1. First/last name, birthday, email address, etc.
 *  Users can create a password
 1. Must be 8+ characters in length
