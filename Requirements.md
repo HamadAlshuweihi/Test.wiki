@@ -46,12 +46,13 @@
      * Users can filter jobs by and scholarships by wage/award
      * Users can filter jobs between full/part-time
      * Users can filter scholarships between essays required/not required
-###Notifications:
+
+### Notifications:
 10. Users can choose to receive notifications for new job and scholarship opportunities that match their criteria.
     * The system will display notifications
 11. Admins can choose to receive notifications for new job and scholarship applications
     * The system will display notifications
-###Admin Panel:
+### Admin Panel:
 12. Admins can log in securely.
     * Admins can enter their email and password to securely log in.
     * Admin is verified and brought to the admin menu screen.
