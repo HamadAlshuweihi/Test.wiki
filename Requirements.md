@@ -4,7 +4,7 @@
 1. Users can sign up with their personal information.
    * Users can/must enter basic biographical information
      1. First/last name, birthday, email address, etc.
-   *  Users can create a password
+   * Users can create a password
      1. Must be 8+ characters in length
      2. Must contain at least one number and one special character
 2. Users can enter their academic history information.
